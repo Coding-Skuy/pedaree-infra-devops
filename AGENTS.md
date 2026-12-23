@@ -2,6 +2,20 @@
 
 Repo `pedaree-infra-devops` adalah infrastruktur Pedaree: CI semua repo, deploy per env (Terraform + k8s + ArgoCD), manajemen secrets, runbook, dan jalur rilis mobile.
 
+## Core bisnis divisi
+
+Pedaree mengelola stok dapur, baik dapur rumah tangga maupun dapur resto dan usaha makanan.
+
+Batas MVP: Satu dapur rumah tangga per akun data (`householdId`), maksimal 400 bahan aktif dan 2.000 batch. 8 kategori, 5 lokasi simpan, 13 satuan baku. Target waste dan stockout dihitung per rumah tangga.
+
+Stok dapur resto termasuk core bisnis, tetapi belum masuk MVP dan belum dijadwalkan. Kebutuhan seperti beberapa staf per dapur, beberapa cabang, dan batas jumlah lebih besar belum dirancang.
+
+- Rujukan: [BRD 00 v1.0.1](https://github.com/Coding-Skuy/Pedaree-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md) (draft).
+- Angka, kontrak, dan aturan MVP tetap mengikuti dokumen v1.0.0 di bawah.
+- PRD, FRD, FSD, dan SRS v1.0.0 divisi ini hanya templat. Pakai isi [v1.0.1](https://github.com/Coding-Skuy/Pedaree-TownHall/blob/main/platform/versions/v1.0.1/README.md).
+- Daftar 13 satuan sudah dikoreksi di [BRD 10 v1.0.1](https://github.com/Coding-Skuy/Pedaree-TownHall/blob/main/platform/versions/v1.0.1/BRD/10-inventori.md).
+- Jangan membangun hal di luar batas MVP tanpa tiket yang disetujui.
+
 ## Sumber kebenaran
 
 Seluruh requirement berada di `Pedaree-TownHall` (versi beku v1.0.0). Repo ini dilarang menduplikasi requirement; bila requirement berubah, buka PR di TownHall dulu.

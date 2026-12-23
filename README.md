@@ -1,5 +1,7 @@
 # pedaree-infra-devops — Infrastruktur dan Rilis Pedaree
 
+> **Core bisnis Pedaree:** Pedaree mengelola stok dapur, baik dapur rumah tangga maupun dapur resto dan usaha makanan. [Selengkapnya](https://github.com/Coding-Skuy/Pedaree-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Divisi **Pedaree (Smart Pantry)**, org **Coding-Skuy**. Opsi A.
 
 TownHall: https://github.com/Coding-Skuy/Pedaree-TownHall
